@@ -1,6 +1,6 @@
 ### 🚀 Inicio 
-* [[Vision]]
-* [[Instalación y Setup]]
+* [[Visión]]
+* [[Identificación de roles clave]]
 * [[Arquitectura del Proyecto]]
 
 ---

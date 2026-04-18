@@ -1,4 +1,5 @@
 #  Declaración de la visión del proyecto
+
 ---
 
 ## Enunciado de visión
