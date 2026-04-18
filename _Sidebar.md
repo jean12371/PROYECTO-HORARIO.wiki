@@ -1,7 +1,7 @@
 ### 🚀 Inicio 
 * [[Visión]]
 * [[Identificación de roles clave]]
-* [Registro de interesados]]
+* [[Registro de interesados]]
 
 ---
 
