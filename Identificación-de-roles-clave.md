@@ -1,9 +1,7 @@
 # Identificación de los roles clave
----
 
 Para el desarrollo del Sistema Inteligente de Planificación de Horarios Académicos, se han definido los siguientes roles clave, los cuales permiten asegurar una adecuada gestión del proyecto, una correcta implementación técnica y el cumplimiento de los objetivos establecidos bajo el enfoque ágil Scrum.
 
----
 
 |Rol| Descripción  |Responsabilidades principales |	
 |--|--|--|

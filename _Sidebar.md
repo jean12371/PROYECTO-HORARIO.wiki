@@ -1,7 +1,7 @@
 ### 🚀 Inicio 
 * [[Visión]]
 * [[Identificación de roles clave]]
-* [[Arquitectura del Proyecto]]
+* [Registro de interesados]]
 
 ---
 
