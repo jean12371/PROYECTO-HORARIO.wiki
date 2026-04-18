@@ -1,5 +1,5 @@
 ### 🚀 Inicio 
-* [[Visión]]
+* [[Vision]]
 * [[Instalación y Setup]]
 * [[Arquitectura del Proyecto]]
 
