@@ -10,7 +10,7 @@
 
 ### 💻 Planificación
 * **Componentes**
-  * [[UI Kit & Estilos]]
+  * [[TDD]]
   * [[Manejo de Estado]]
 * **Guías de Estilo**
   * [[Convenciones de Naming]]
