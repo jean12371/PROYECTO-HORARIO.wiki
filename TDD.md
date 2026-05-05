@@ -29,10 +29,12 @@ Caso de prueba CP-01:
 - Proceso: guardar en BD 
 - Resultado esperado: registro almacenado correctamente 
 - Resultado alterno: error si campos vacíos 
+
 Caso de prueba CP-02:
 - Nombre: Listar experiencias educativas 
 - Entrada: consulta a BD 
 - Resultado esperado: lista de EE mostrada correctamente 
+
 Caso de prueba CP-03:
 - Nombre: Eliminar experiencia educativa 
 - Entrada: ID de EE 
@@ -42,10 +44,12 @@ Caso de prueba CP-04:
 - Nombre: Registrar clase 
 - Entrada: día, hora inicio, hora fin, salón, EE 
 - Resultado esperado: clase registrada en BD 
+
 Caso de prueba CP-05:
 - Nombre: Validar solapamiento de horarios 
 - Entrada: dos clases con misma hora 
 - Resultado esperado: error o restricción 
+
 Caso de prueba CP-06:
 - Nombre: Eliminar clase 
 - Entrada: ID clase 
@@ -55,6 +59,7 @@ Caso de prueba CP-07:
 - Nombre: Mostrar horario completo 
 - Entrada: datos de BD 
 - Resultado esperado: vista organizada por días y horas 
+
 Caso de prueba CP-08:
 - Nombre: Visualización sin datos 
 - Entrada: BD vacía 
@@ -64,10 +69,12 @@ Caso de prueba CP-09:
 - Nombre: Conexión a MySQL 
 - Entrada: credenciales correctas 
 - Resultado esperado: conexión exitosa 
+
 Caso de prueba CP-10:
 - Nombre: Error de conexión 
 - Entrada: credenciales incorrectas 
 - Resultado esperado: mensaje de error 
+
 Caso de prueba CP-11:
 - Nombre: Integridad de datos (FK) 
 - Entrada: clase con idEE inexistente 
