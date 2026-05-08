@@ -6,12 +6,12 @@ El análisis económico contempla todos los costos asociados al desarrollo del S
 
 | Rol                             | Cantidad | Hrs/semana | Semanas | Total Hrs | Costo (S/.) |
 | ------------------------------- | -------- | ---------- | ------- | --------- | ----------- |
-| Jefe de Proyecto / Scrum Master | 1        | 20         | 16      | 320       | ?           |
-| Arquitecto de Software / IA     | 1        | 25         | 16      | 400       | ?           |
-| Desarrollador Backend (CSP)     | 2        | 30         | 16      | 960       | ?           |
-| Desarrollador Frontend          | 1        | 25         | 16      | 400       | ?           |
-| QA / Tester                     | 1        | 15         | 12      | 180       | ?           |
-| TOTAL RRHH                      | 6        | -          | -       | 2,260 hrs | ?           |
+| Jefe de Proyecto / Scrum Master | 1        | 20         | 16      | 320       | 10,200      |
+| Arquitecto de Software / IA     | 1        | 25         | 16      | 400       | 13,000      |
+| Desarrollador Backend (CSP)     | 2        | 30         | 16      | 960       | 12,000      |
+| Desarrollador Frontend          | 1        | 20         | 16      | 320       | 10,000      |
+| QA / Tester                     | 1        | 15         | 12      | 180       | 4,500       |
+| TOTAL RRHH                      | 6        | -          | -       | 2,180 hrs | 49, 700     |
 
 ## Infraestructura Tecnológica
 
