@@ -5,16 +5,18 @@
 * [[Acta de Constitución]]
 * [[Product Backlog]]
 * [[Épicas del Producto]]
+* [[TDD]]
 
 ---
 
 ### 💻 Planificación
-* **Componentes**
-  * [[TDD]]
-  * [[Manejo de Estado]]
-* **Guías de Estilo**
-  * [[Convenciones de Naming]]
-  * [[Testing de UI]]
+
+* [[Planificación del Proyecto]]
+* [[Presupuesto del Proyecto]]
+* [[Registro de Riesgos]]
+* [[SDD]]
+* [[Gestión del Repositorio en GitHub]]
+
 
 ---
 

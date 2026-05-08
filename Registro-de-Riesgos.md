@@ -1,0 +1,21 @@
+# GESTIÓN DE RIESGOS Y OPORTUNIDADES
+## Registro de Riesgos
+
+| ID | Descripción del Riesgo | Prob. | Impacto | Severidad | Estrategia de Mitigación |
+|--|--|--|--|--|--|
+| R-01 | Complejidad NP-hard del CSP: El espacio de búsqueda crece exponencialmente con el número de cursos y restricciones, haciendo inviable la solución exacta en tiempo real. | Alta | Muy Alto | Crítica | Implementar heurísticas de búsqueda (MRV, grado, LCV) y técnicas de propagación de restricciones (AC-3). Definir tiempo límite de búsqueda con solución sub-óptima aceptable como fallback. |
+| R-02 | Requisitos ambiguos del currículo flexible: Las reglas de electivos optativos y sus interacciones con horarios fijos pueden estar insuficientemente definidas al inicio. | Alta | Alto | Alta | Aplicar Spec-Driven Development (SDD): documentar en Spec.md todos los casos límite de currículo flexible antes de iniciar la implementación (Sprint 7). |
+| R-03 | Solapamiento de restricciones conflictivas: Que las restricciones duras del sistema sean matemáticamente incompatibles (ej. todos los docentes solo disponibles el mismo horario). | Media | Muy Alto | Alta | Implementar módulo de diagnóstico de infactibilidad (detección de conflictos antes de ejecutar el solver) y notificar al administrador con recomendaciones específicas de ajuste. |
+| R-04 | Rotación de miembros del equipo: La salida de un desarrollador con conocimiento del motor CSP puede paralizar el sprint. | Media | Alto | Alta | Documentación técnica continua en el repositorio GitHub. Pair programming obligatorio en los módulos críticos (EP-02 y EP-03). Knowledge sharing semanal. |
+| R-05 | Dependencia de datos externos (ERP académico): El módulo de importación (US-12) depende de la disponibilidad y formato de la API del sistema académico institucional. | Media | Medio | Media | Diseñar adaptadores (patrón Adapter) para múltiples formatos de entrada (CSV, JSON, XML). Desarrollar módulo de carga manual como respaldo. |
+| R-06 | Brechas de seguridad en la API REST: Exposición no autorizada de horarios y datos de docentes a través de endpoints sin autenticación adecuada. | Baja | Alto | Media | Implementar autenticación JWT, roles y permisos diferenciados (RBAC), y revisión de seguridad en cada Pull Request. Incluir pruebas de seguridad en el pipeline CI/CD. |
+| R-07 | Deuda técnica acumulada: La presión de entregas por sprint puede llevar a implementaciones apresuradas que dificulten la extensibilidad del sistema. | Alta | Medio | Media | Establecer Definition of Done (DoD) que incluya cobertura de pruebas >= 70%, revisión de código por al menos 1 revisor y análisis estático con SonarQube. |
+
+## Registro de Oportunidades
+
+| ID | Oportunidad | Impacto Esperado | Estrategia de Aprovechamiento |
+|--|--|--|--|
+| O-01 | Escalabilidad a otras instituciones educativas: El motor CSP puede reutilizarse en colegios, institutos y otras universidades con mínimas adaptaciones. | Muy Alto | Diseñar el sistema con arquitectura modular y API REST genérica. Publicar el núcleo CSP como librería de código abierto en GitHub (MIT License) para construir reputación y base de usuarios. |
+| O-02 | Integración con IA generativa para sugerencias: Usar modelos de lenguaje (GPT/Claude API) para recomendar horarios óptimos en lenguaje natural al administrador. | Alto | Incluir en el roadmap v3.0 la integración con APIs de IA. El Spec.md debe contemplar los endpoints necesarios desde el diseño inicial para facilitar la extensión futura. |
+| O-03 | Publicación académica: El algoritmo de optimización CSP aplicado a horarios académicos con currículo flexible puede ser publicado como paper en conferencias de ingeniería. | Alto | Documentar el algoritmo formalmente (notación matemática, pseudocódigo, análisis de complejidad) en el repositorio. El arquitecto lidera la redacción del paper al concluir el proyecto. |
+| O-04 | Certificación como solución Green Software: El enfoque de eficiencia energética del sistema puede ser certificado bajo estándares de la Green Software Foundation. | Medio | Medir y documentar el consumo energético del algoritmo antes y después de optimizaciones. Usar herramientas como CodeCarbon para medir emisiones de CO2 del proceso de cómputo. |
