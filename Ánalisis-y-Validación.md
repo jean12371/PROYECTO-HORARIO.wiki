@@ -29,7 +29,8 @@ Su finalidad es:
 | Administrador del Sistema | Gestiona usuarios y configuraciones. |
 | Dirección Académica | Supervisa indicadores y resultados globales. |
 
-### Restricciones críticasRestricciones docentes
+### Restricciones críticas
+Restricciones docentes: 
 
 - Docente TC: máximo 36 horas semanales.
 - Docente MT: máximo 20 horas semanales.
@@ -153,8 +154,9 @@ Minimizar:
 
 Se seleccionó CSP debido a su capacidad para manejar múltiples restricciones simultáneamente.
 
-# Actualización del MVPMejoras funcionales
+# Actualización del MVP
 
+Mejoras funcionales 
 - Gestión completa de docentes.
 - Gestión de aulas.
 - Gestión de cursos.
@@ -197,4 +199,4 @@ Documentación actualizada
 - Casos de uso
 - Modelo de datos
 - Arquitectura del sistema
-- Evidencias de pruebas
+- Evidencias de prueb
