@@ -21,8 +21,7 @@
 ---
 
 ### ⚙️ Implementación
-* **Endpoints**
-  * [[Autenticación JWT]]
+  * [[Ánalisis y Validación]]
   * [[Manejo de Usuarios]]
   * [[Gestión de Productos]]
 * **Base de Datos**
