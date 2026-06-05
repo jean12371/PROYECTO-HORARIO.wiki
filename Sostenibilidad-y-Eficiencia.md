@@ -81,7 +81,7 @@ La prueba se realizó sobre el módulo de gestión de horarios, que es el compon
 | Número de consultas SQL por sesión | 25 | 15 | ↓ 40% |
 | Registros transferidos por consulta | 100% de columnas | Solo campos requeridos | ↓ 45% |
 
-Las métricas obtenidas reflejan las mejoras implementadas mediante optimización de consultas SQL, creación de índices en PostgreSQL, uso de consultas específicas en MyBatis y reducción de consultas repetidas.
+Las métricas obtenidas reflejan las mejoras implementadas mediante optimización de consultas SQL, creación de índices en PostgreSQL, uso de consultas específicas y reducción de consultas repetidas.
 
 ### 4.2 Huella de carbono — metodología Green Software Foundation
 
