@@ -22,7 +22,7 @@
 
 ### ⚙️ Implementación
   * [[Ánalisis y Validación]]
-  * [[Manejo de Usuarios]]
+  * [[Sostenibilidad y Eficiencia]]
   * [[Gestión de Productos]]
 * **Base de Datos**
   * [[Esquema de Tablas]]
