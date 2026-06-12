@@ -23,7 +23,7 @@
 ### ⚙️ Implementación
   * [[Ánalisis y Validación]]
   * [[Sostenibilidad y Eficiencia]]
-  * [[Gestión de Productos]]
+  * [[Testing y Calidad]]
 * **Base de Datos**
   * [[Esquema de Tablas]]
   * [[Migraciones y Seeds]]
