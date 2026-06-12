@@ -162,8 +162,8 @@ Resultado: **12/12 pruebas aprobadas.**
 - Reportes en consola
 
 ## 5. Pruebas End-to-End 
-**horario-flow.cy.ts**
-**Golden Path**
+**horario-flow.cy.ts**  
+**Golden Path**     
 Administrador:
 - Inicia sesión.
 - Registra materia.
@@ -247,4 +247,3 @@ coverageThreshold: {
 | E2E | Cypress | ✅ |
 | Cobertura | LCOV/HTML | ✅ |
 
-## 8. Reproducción
