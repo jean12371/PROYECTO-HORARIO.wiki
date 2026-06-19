@@ -24,8 +24,7 @@
   * [[Ánalisis y Validación]]
   * [[Sostenibilidad y Eficiencia]]
   * [[Testing y Calidad]]
-* **Base de Datos**
-  * [[calidad]]
+  * [[SonarQube]]
   * [[Informe Final del Proyecto]]
 
 ---
