@@ -1,4 +1,4 @@
-# testting de calidad
+# Testting de calidad
 
 # TP2 – Revisión Integral de Calidad (PROYECTO-HORARIO)
 
@@ -6,10 +6,9 @@
 PROYECTO-HORARIO – Sistema de Gestión y Generación de Horarios Académicos
 
 ## Stack Tecnológico
-- Frontend: React
+- Frontend: React +tailwind
 - Backend: Node.js + Express
 - Base de Datos: PostgreSQL
-- ORM: Prisma
 - Autenticación: JWT
 - Testing: Jest, React Testing Library y Playwright
 
@@ -31,15 +30,11 @@ PROYECTO-HORARIO – Sistema de Gestión y Generación de Horarios Académicos
 
 ### 1.1 Documentación de Calidad
 
-Se creó la carpeta: `docs/calidad/`
+Se creó la carpeta: `.scannerwork/`
 
 | Archivo | Propósito |
 |--------|----------|
-| README.md | Índice general |
-| sonarcloud.md | Configuración Sonar |
-| owasp-top10-2025.md | Matriz de riesgos |
-| wcag-auditoria.md | Auditoría de accesibilidad |
-| sus.md | Evaluación de usabilidad |
+| report-task.txt | Reporte General |
 
 ---
 
