@@ -26,7 +26,7 @@
   * [[Testing y Calidad]]
 * **Base de Datos**
   * [[calidad]]
-  * [[Migraciones y Seeds]]
+  * [[Informe Final del Proyecto]]
 
 ---
 
