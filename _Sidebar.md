@@ -25,7 +25,7 @@
   * [[Sostenibilidad y Eficiencia]]
   * [[Testing y Calidad]]
 * **Base de Datos**
-  * [[Calidad]]
+  * [[informe final del proyecto]]
   * [[Migraciones y Seeds]]
 
 ---
