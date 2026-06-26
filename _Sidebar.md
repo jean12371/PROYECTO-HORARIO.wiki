@@ -41,6 +41,7 @@
 ### 📖 Lanzamiento
 * [[Documentación de Capacitación]]
 * [[Acta de Constitución 2]]
+* [[Declaración de Trabajo]]
 * [[Preguntas Frecuentes (FAQ)]]
 
 ---
