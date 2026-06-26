@@ -25,19 +25,21 @@
   * [[Sostenibilidad y Eficiencia]]
   * [[Testing y Calidad]]
   * [[SonarQube]]
-  * [[Informe Final del Proyecto]]
-  * [[Informe Final]]
+
 ---
 
 ### 🛠️ Revision y Restrospectiva
-* [[Variables de Entorno]]
-* [[Pipeline de CI-CD]]
-* [[Configuración de Docker]]
+* [[Informe Final del Proyecto]]
+* [[Informe Final]]
+* [[Incidencias]]
+* [[Registro de Defectos]]
+* [[Registro de Supuestos]]
+* [[Registro de Impedimentos]]
 
 ---
 
 ### 📖 Lanzamiento
-* [[Glosario de Términos]]
+* [[Documentación de Capacitación]]
 * [[Preguntas Frecuentes (FAQ)]]
 
 ---
