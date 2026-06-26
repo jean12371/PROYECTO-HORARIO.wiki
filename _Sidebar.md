@@ -40,6 +40,7 @@
 
 ### 📖 Lanzamiento
 * [[Documentación de Capacitación]]
+* [[Acta de Constitución 2]]
 * [[Preguntas Frecuentes (FAQ)]]
 
 ---
