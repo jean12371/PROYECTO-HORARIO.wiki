@@ -26,7 +26,7 @@
   * [[Testing y Calidad]]
   * [[SonarQube]]
   * [[Informe Final del Proyecto]]
-
+  * [[Informe Final]]
 ---
 
 ### 🛠️ Revision y Restrospectiva
