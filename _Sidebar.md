@@ -42,10 +42,7 @@
 * [[Documentación de Capacitación]]
 * [[Acta de Constitución 2]]
 * [[Declaración de Trabajo]]
-* [[Preguntas Frecuentes (FAQ)]]
+
 
 ---
 
-### 📖 Cierre
-* [[Glosario de Términos]]
-* [[Preguntas Frecuentes (FAQ)]]
